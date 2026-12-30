@@ -3,7 +3,7 @@
  
 ### git clone 
 
-## Bharat
+## Bharath
 
 ####
 
