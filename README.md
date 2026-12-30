@@ -13,7 +13,7 @@ python3.11 -m venv venv
 
 source venv/bin/activate
 
-pip install --upgrade pi
+pip install --upgrade pip
 
 pip install langchain langchain-google-genai google-generativeai
 
