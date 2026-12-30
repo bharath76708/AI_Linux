@@ -9,7 +9,7 @@
 
 sudo yum install python3.11 -y
 
-python3.11 -m venv ven
+python3.11 -m venv venv
 
 source venv/bin/activate
 
